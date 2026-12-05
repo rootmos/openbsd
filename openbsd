@@ -78,6 +78,30 @@ class Version:
         return cls.versions.get(version)
 
 DEFAULT_VERSION = Version.add(
+    version = "8.0",
+    pub = lines(
+        "untrusted comment: openbsd 8.0 base public key",
+        "RWSMSt0erHTctUxq2JDAgQRo64ztikp8JvQeiSPte3NZ0Geou0TkTEiE",
+    ),
+    archs = {
+        "amd64": "0ce150dd457abd3344040604a27640e894970307b7cddf214eb7aed0564f5d67",
+        "i386": "60dbad0c10577fe3f66d4e29c3a350a00cb906980092e5f342b5ab22fc2c510b",
+    },
+)
+
+Version.add(
+    version = "7.9",
+    pub = lines(
+        "untrusted comment: openbsd 7.9 base public key",
+        "RWTSdNN9A3yvWNn7mUjXwv9DOCOUnyfuV+mq1iGPIfD+NhN8EYnEQ1at",
+    ),
+    archs = {
+        "amd64": "50bec66f28426a22b9c9436f6a87cf3e7029e636bb915ba1d0db80d638881b87",
+        "i386": "79f8a056acc349e72fc6b4e1888690447e33159770e0751a305a0f73a71cbff3",
+    },
+)
+
+Version.add(
     version = "7.8",
     pub = lines(
         "untrusted comment: openbsd 7.8 base public key",
