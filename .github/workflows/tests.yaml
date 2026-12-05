@@ -40,23 +40,24 @@ jobs:
     needs:
       - deps
     strategy:
+      fail-fast: false
       matrix:
         release:
-          - version: 8.0
+          - version: "8.0"
             mirror: "https://cdn.openbsd.org/pub/OpenBSD"
-          - version: 7.9
+          - version: "7.9"
             mirror: "https://cdn.openbsd.org/pub/OpenBSD"
-          - version: 7.8
+          - version: "7.8"
             mirror: "https://cdn.openbsd.org/pub/OpenBSD"
-          - version: 7.7
+          - version: "7.7"
             mirror: "https://cdn.openbsd.org/pub/OpenBSD"
-          - version: 7.6
+          - version: "7.6"
             mirror: "https://ftp.lysator.liu.se/pub/OpenBSD"
-          - version: 7.5
+          - version: "7.5"
             mirror: "https://ftp.lysator.liu.se/pub/OpenBSD"
-          - version: 7.4
+          - version: "7.4"
             mirror: "https://ftp.lysator.liu.se/pub/OpenBSD"
-          - version: 7.3
+          - version: "7.3"
             mirror: "https://ftp.lysator.liu.se/pub/OpenBSD"
         arch: [ amd64, i386 ]
     runs-on: ubuntu-latest
@@ -107,7 +108,7 @@ jobs:
       - base
     strategy:
       matrix:
-        version: [ 8.0 ]
+        version: [ "8.0" ]
         arch: [ amd64 ]
     runs-on: ubuntu-latest
     env:
